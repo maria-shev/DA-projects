@@ -34,4 +34,4 @@
 
 Бизнес-аналитик с опытом работы на стыке продукта, процессов и данных (FinTech, BioTech, InsurTech). Технический бэкграунд: SQL, Python, работа с API. Магистратура по управлению высокотехнологичным бизнесом (НИУ ИТМО, майноры AI/IoT).
 
-[LinkedIn](https://linkedin.com) · [Telegram](https://t.me/Mmaria_sh)
+[LinkedIn](https://linkedin.com/in/maria-s-business-analyst) · [Telegram](https://t.me/Mmaria_sh)
